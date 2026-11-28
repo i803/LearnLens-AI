@@ -6,6 +6,10 @@ LearnLens AI is an adaptive-learning prototype designed to help students underst
 
 > **Project status:** Hackathon / research prototype. Learning diagnoses and mastery values are estimates to support student and teacher review. They are not formal grades, clinical-style diagnoses, or evidence of learning improvement without a properly evaluated pilot.
 
+## Kenver’s contribution
+
+I worked on deployment for our hackathon team. I configured the Next.js frontend and FastAPI backend as separate Vercel services, set the Python entry point, and included the bundled learning content in the backend function. The [deployment configuration commit](https://github.com/i803/LearnLens-AI/commit/24fea578804a812c58641812a7a80dfa5bde7d88) shows the routing and packaging decisions.
+
 ## Contents
 
 * [Why LearnLens](#why-learnlens)
